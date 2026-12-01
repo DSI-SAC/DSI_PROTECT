@@ -1,0 +1,6 @@
+{
+  "name": "DSI PROTECT — Seguridad Electrónica & Infraestructura",
+  "description": "Utilizamos tecnologías contra incendios de marcas certificadas como Mircom y Cofem, ofreciendo soluciones confiables para la detección, prevención y protección contra incendios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
